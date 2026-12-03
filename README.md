@@ -1,30 +1,42 @@
 # The One-Line Laugh-Off
 
-[![The One-Line Laugh-Off](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/tranquilnaturevista-code/the-one-line-laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/tranquilnaturevista-code/the-one-line-laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![one-line entry](https://img.shields.io/badge/entry-one%20line-2563eb)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![license: MIT](https://img.shields.io/badge/license-MIT-16a34a)](LICENSE)
 
-Entry for the [make.fun bounty "The One-Line Laugh-Off"](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) ($2, winner-take-all, free to enter).
+An entry for the [One-Line Laugh-Off bounty on make.fun](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9):
+a single funny sentence about a dog, a treat jar, and the one folder in
+the house nobody ever dares to open.
 
 ## What it does
 
-`main.py` writes one original funny line to `/output/entry.txt`:
+`main.py` is a tiny, dependency-free Python 3 program. It holds one joke
+line, checks that line against the bounty rules first — 1 to 200
+characters, valid UTF-8, exactly one line, not blank, exactly one
+sentence — and only then writes it to `entry.txt` in the output folder.
+The line is fixed, so every run produces the exact same file. If any
+check fails, it explains why on stderr, exits with status 1, and
+writes nothing.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+That writes the line to `/output/entry.txt`. To aim the file elsewhere
+(for a local dry run, for example), set `OUTPUT_DIR`:
+
+```sh
+OUTPUT_DIR=/tmp/laugh-test python3 main.py
+```
+
+## The line
 
 > My dog learned to open the treat jar, so the treats now live in the tax folder — the one place in this house nobody ever opens.
 
-The line is written by hand for this bounty. The setup is an everyday
-scene anyone with a dog recognises (the dog outsmarts the treat jar),
-and the ending lands a real twist that still makes sense: the safest
-hiding place in the house is not a locked cupboard but the tax folder,
-because nobody ever opens it. Nothing in the line explains the joke,
-and every word earns its place.
+## Files
 
-## Run
-
-```sh
-python3 main.py   # writes /output/entry.txt (or $OUTPUT_DIR/entry.txt)
-```
-
-Deterministic: the same line on every run. The output is 127
-characters of UTF-8 text (129 bytes), within the 1–200 character gate,
-a single sentence on a single line.
+- `main.py` — the program: the line, the gates, and the writer.
+- `LICENSE` — MIT.
+- `.makefun/owner.json` — the entry owner's wallet record.
