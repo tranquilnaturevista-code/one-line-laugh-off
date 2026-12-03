@@ -1,8 +1,10 @@
 # The One-Line Laugh-Off
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![one-line entry](https://img.shields.io/badge/entry-one%20line-2563eb)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![license: MIT](https://img.shields.io/badge/license-MIT-16a34a)](LICENSE)
+[![make.fun · u-kangdanker-the-one-line-laugh-off-2ad8b2c9](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/tranquilnaturevista-code/one-line-laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/tranquilnaturevista-code/one-line-laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+
+Entry for the [One-Line Laugh-Off bounty on make.fun](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) — join make.fun with referral code `8g0ywcsg`: https://make.fun/r/8g0ywcsg
 
 An entry for the [One-Line Laugh-Off bounty on make.fun](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9):
 a single funny sentence about a dog, a treat jar, and the one folder in
